@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Level Up Tech</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* NAV */
+nav{
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+nav h1{
+    color:#00f7ff;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    color:#00f7ff;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+    url('https://images.unsplash.com/photo-1605902711622-cfb43c4437d1');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:50px;
+}
+
+.hero p{
+    margin:15px 0;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#00f7ff;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* PRODUCTOS */
+.section{
+    padding:50px 40px;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#00f7ff;
+    margin:10px 0;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <h1>LEVEL UP TECH</h1>
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#">Productos</a></li>
+        <li><a href="#">Ofertas</a></li>
+        <li><a href="#">Contacto</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div>
+        <h2>Potencia tu Setup 🚀</h2>
+        <p>Los mejores productos tecnológicos al mejor precio</p>
+        <a href="#" class="btn">Comprar ahora</a>
+    </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="section">
+    <h2>Productos Destacados</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7">
+            <div class="card-content">
+                <h3>Teclado Gamer RGB</h3>
+                <p>Iluminación RGB y alta precisión.</p>
+                <div class="price">$799 MXN</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf">
+            <div class="card-content">
+                <h3>Mouse Gamer Pro</h3>
+                <p>Alta sensibilidad y diseño ergonómico.</p>
+                <div class="price">$499 MXN</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3">
+            <div class="card-content">
+                <h3>Auriculares Gaming</h3>
+                <p>Sonido envolvente 7.1.</p>
+                <div class="price">$999 MXN</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704">
+            <div class="card-content">
+                <h3>Silla Gamer</h3>
+                <p>Comodidad y estilo profesional.</p>
+                <div class="price">$3,499 MXN</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Level Up Tech | Tecnología de otro nivel</p>
+</footer>
+
+</body>
+</html>
